@@ -15,8 +15,8 @@
     <div class="container header-inner">
       <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">✦</span><span>Sofia Sønderup Cárdenas</span></a>
       <nav class="navigation" aria-label="Hovedmenu" data-en-label="Main navigation">
-        <a href="#projekter" data-en="Projects">Projekter</a>
         <a href="#om-mig" data-en="About">Om mig</a>
+        <a href="#projekter" data-en="Projects">Projekter</a>
         <a href="#kontakt" data-en="Contact">Kontakt</a>
       </nav>
       <button class="language-button" type="button" aria-label="Skift til engelsk" id="language-button">EN</button>
@@ -48,67 +48,6 @@
       </div>
     </section>
 
-    <!-- Projekter og deres interaktive medier -->
-    <section class="container projects section-space" id="projekter" aria-labelledby="projects-title">
-      <h2 id="projects-title" data-en="Selected projects">Udvalgte projekter</h2>
-      <p class="section-intro" data-en="Three projects in web design, digital design and campaign video.">Tre projekter inden for webdesign, digitalt design og kampagnevideo.</p>
-
-      <article class="project" aria-labelledby="kro-title">
-        <div class="project-copy">
-          <p class="eyebrow" data-en="WEB DESIGN · D&D">WEBDESIGN · D&D</p>
-          <h3 id="kro-title">Skovens Kro</h3>
-          <p data-en="A website for players who want to explore Dungeons & Dragons or find a group to play with.">Et website til spillere, der vil udforske Dungeons & Dragons eller finde nogen at spille med.</p>
-          <a class="text-link" href="https://skovenskro.dk/" data-en="Visit Skovens Kro ↗">Besøg Skovens Kro ↗</a>
-          <p class="media-hint" data-en="Scroll inside the preview to see the rest of the mock-up.">Rul inde i visningen for at se resten af skitsen.</p>
-        </div>
-        <div class="project-media">
-          <div class="browser-bar"><span aria-hidden="true">● ● ●</span><span>skovenskro.dk</span></div>
-          <div class="site-preview" tabindex="0" role="region" aria-label="Rulbar skitse af Skovens Kro" data-en-label="Scrollable Skovens Kro mock-up">
-            <img src="images/skovenskro.svg" width="780" height="1490" loading="lazy" alt="Skitse af Skovens Kro med grønne overskrifter, en guide til nye D&D-spillere og en sektion om at finde en gruppe" data-en-alt="Skovens Kro mock-up with green headings, a beginner guide and a section on finding a D&D group">
-          </div>
-        </div>
-      </article>
-
-      <article class="project project-alternate" aria-labelledby="music-title">
-        <div class="project-copy">
-          <p class="eyebrow" data-en="DIGITAL DESIGN">DIGITALT DESIGN</p>
-          <h3 id="music-title">World of Music</h3>
-          <p data-en="A digital concept for exploring music. The gallery has space for sketches, interface design and the finished screens.">Et digitalt koncept til at gå på opdagelse i musik. Galleriet har plads til skitser, interfacedesign og de færdige skærme.</p>
-        </div>
-        <figure class="project-media gallery" aria-labelledby="music-title">
-          <!-- Udskift de tre billedlinks i portfolio.js, eller vælg filer i browseren. -->
-          <img id="gallery-image" src="https://placehold.co/1120x700/E7DDF4/352549/webp?text=World+of+Music" alt="Pladsholder til projektets oversigtsbillede" width="1120" height="700" loading="lazy">
-          <figcaption class="media-toolbar">
-            <button type="button" id="gallery-prev" data-en="← Previous">← Forrige</button>
-            <span id="gallery-status" role="status">1 / 3</span>
-            <button type="button" id="gallery-next" data-en="Next →">Næste →</button>
-          </figcaption>
-          <label class="file-picker"><span data-en="Choose your own images">Vælg dine egne billeder</span><input id="gallery-files" type="file" accept="image/*" multiple></label>
-        </figure>
-      </article>
-
-      <article class="project" aria-labelledby="normal-title">
-        <div class="project-copy">
-          <p class="eyebrow" data-en="CAMPAIGN · AFTER EFFECTS">KAMPAGNE · AFTER EFFECTS</p>
-          <h3 id="normal-title" data-en="NORMAL Christmas campaign">NORMAL julekampagne</h3>
-          <p data-en="A Christmas campaign concept with short clips edited in After Effects. Choose a clip and explore the pacing, text and motion.">Et julekampagnekoncept med korte klip redigeret i After Effects. Vælg et klip, og se hvordan klipning, tekst og bevægelse spiller sammen.</p>
-        </div>
-        <div class="project-media video-player">
-          <!-- Tilføj egne videofiler til listen i portfolio.js, eller vælg videoer her. -->
-          <video id="campaign-video" controls playsinline preload="metadata" poster="https://placehold.co/1120x630/292036/EFE7FC/webp?text=NORMAL" aria-label="Kampagnevideo" data-en-label="Campaign video"></video>
-          <div class="media-toolbar">
-            <button type="button" id="video-prev" disabled data-en="← Previous">← Forrige</button>
-            <span id="video-count">0 / 0</span>
-            <button type="button" id="video-next" disabled data-en="Next →">Næste →</button>
-          </div>
-          <label class="clip-select" hidden><span data-en="Jump to clip">Gå til klip</span><select id="video-select"></select></label>
-          <label class="volume"><span data-en="Volume">Lydniveau</span><input id="video-volume" type="range" min="0" max="100" value="100" aria-label="Lydniveau" data-en-label="Volume"><output id="volume-value" for="video-volume">100 %</output></label>
-          <p class="media-hint" id="video-status" role="status">Vælg dine videoer for at afspille dem.</p>
-          <label class="file-picker"><span data-en="Choose videos">Vælg videoer</span><input id="video-files" type="file" accept="video/*,.mp4,.webm" multiple></label>
-        </div>
-      </article>
-    </section>
-
     <!-- Personlig introduktion, uddannelse og erfaring -->
     <section class="about section-space" id="om-mig" aria-labelledby="about-title">
       <div class="container about-inner">
@@ -126,16 +65,101 @@
       </div>
     </section>
 
+    <!-- Projekter og deres interaktive medier -->
+    <section class="container projects section-space" id="projekter" aria-labelledby="projects-title">
+      <h2 id="projects-title" data-en="Selected projects">Udvalgte projekter</h2>
+      <p class="section-intro" data-en="Three projects in web design, digital design and campaign video.">Tre projekter inden for webdesign, digitalt design og kampagnevideo.</p>
+
+      <article class="project" aria-labelledby="kro-title">
+        <div class="project-copy">
+          <p class="eyebrow" data-en="WEB DESIGN · D&D">WEBDESIGN · D&D</p>
+          <h3 id="kro-title">Skovens Kro</h3>
+          <p data-en="A website for players who want to explore Dungeons & Dragons or find a group to play with.">Et website til spillere, der vil udforske Dungeons & Dragons eller finde nogen at spille med.</p>
+          <a class="text-link" href="https://skovenskro.dk/" data-en="Visit Skovens Kro ↗">Besøg Skovens Kro ↗</a>
+          <p class="media-hint" data-en="Scroll inside the preview to see the rest of the mock-up.">Rul inde i visningen for at se resten af skitsen.</p>
+        </div>
+        <div class="project-media">
+          <div class="browser-bar"><span aria-hidden="true">● ● ●</span><span>skovenskro.dk</span></div>
+          <div class="site-preview" tabindex="0" role="region" aria-label="Rulbar skitse af Skovens Kro" data-en-label="Scrollable Skovens Kro mock-up">
+            <img src="https://file.garden/aEnM9GK7YhOgwBRb/Skovens%20Kro%20%E2%80%94%20dit%20f%C3%B8rste%20eventyr%20begynder%20her_pages-to-jpg-0001.jpg?v=1797343685150" width="780" height="1490" loading="lazy" alt="Skitse af Skovens Kro med grønne overskrifter, en guide til nye D&D-spillere og en sektion om at finde en gruppe" data-en-alt="Skovens Kro mock-up with green headings, a beginner guide and a section on finding a D&D group">
+          </div>
+        </div>
+      </article>
+
+      <article class="project project-alternate" aria-labelledby="music-title">
+        <div class="project-copy">
+          <p class="eyebrow" data-en="DIGITAL DESIGN">DIGITALT DESIGN</p>
+          <h3 id="music-title">World of Music</h3>
+          <p data-en="A digital concept for exploring music. The gallery has space for sketches, interface design and the finished screens.">Et digitalt koncept til at gå på opdagelse i musik. Galleriet har plads til skitser, interfacedesign og de færdige skærme.</p>
+        </div>
+        <figure class="project-media gallery" aria-labelledby="music-title">
+          <!-- Udskift de tre billedlinks i portfolio.js, eller vælg filer i browseren. -->
+          <div class="media-slide">
+            <img id="gallery-image" src="https://placehold.co/1120x700/E7DDF4/352549/webp?text=World+of+Music" alt="Pladsholder til projektets oversigtsbillede" width="1120" height="700" loading="lazy">
+          </div>
+          <figcaption class="media-toolbar">
+            <button type="button" id="gallery-prev" data-en="← Previous">← Forrige</button>
+            <span id="gallery-status" role="status">1 / 3</span>
+            <button type="button" id="gallery-next" data-en="Next →">Næste →</button>
+          </figcaption>
+        </figure>
+      </article>
+
+      <article class="project" aria-labelledby="normal-title">
+        <div class="project-copy">
+          <p class="eyebrow" data-en="CAMPAIGN · AFTER EFFECTS">KAMPAGNE · AFTER EFFECTS</p>
+          <h3 id="normal-title" data-en="NORMAL Christmas campaign">NORMAL julekampagne</h3>
+          <p data-en="A Christmas campaign concept with short clips edited in After Effects. Choose a clip and explore the pacing, text and motion.">Et julekampagnekoncept med korte klip redigeret i After Effects. Vælg et klip, og se hvordan klipning, tekst og bevægelse spiller sammen.</p>
+        </div>
+        <div class="project-media video-player">
+          <!-- Tilføj videoer i campaignClips i portfolio.js. -->
+          <div class="media-slide">
+            <video id="campaign-video" controls playsinline preload="metadata" aria-label="Kampagnevideo" data-en-label="Campaign video"></video>
+          </div>
+          <div class="media-toolbar">
+            <button type="button" id="video-prev" disabled data-en="← Previous">← Forrige</button>
+            <span id="video-status" role="status"></span>
+            <span id="video-count">0 / 0</span>
+            <button type="button" id="video-next" disabled data-en="Next →">Næste →</button>
+          </div>
+          <label class="clip-select" hidden><span data-en="Jump to clip">Gå til klip</span><select id="video-select"></select></label>
+          <label class="volume"><span data-en="Volume">Lydniveau</span><input id="video-volume" type="range" min="0" max="100" value="100" aria-label="Lydniveau" data-en-label="Volume"><output id="volume-value" for="video-volume">100 %</output></label>
+        </div>
+      </article>
+    </section>
+
     <!-- Kontaktoplysninger -->
     <section class="container contact section-space" id="kontakt" aria-labelledby="contact-title">
-      <div class="contact-panel">
+      <header class="contact-banner">
+        <span aria-hidden="true">✦</span>
         <h2 id="contact-title" data-en="Let’s talk">Lad os tales ved</h2>
-        <p data-en="Do you have an internship or a project we could talk about? I’d love to hear from you.">Har I en praktikplads eller et projekt, vi kunne tale om? Jeg vil gerne høre fra jer.</p>
-        <!-- Indsæt din e-mail og dit telefonnummer her inden udgivelse. -->
-        <address>
-          <span><strong data-en="Email">E-mail</strong> <span data-en="[Your email address]">[Din e-mailadresse]</span></span>
-          <span><strong data-en="Phone">Telefon</strong> <span data-en="[Your phone number]">[Dit telefonnummer]</span></span>
-        </address>
+      </header>
+      <div class="contact-grid">
+        <div>
+          <h3 data-en="Have a project in mind?">Har du en idé til et projekt?</h3>
+          <p data-en="I’d love to hear about your idea. If you’re looking for an intern, I’d also love to hear about your team.">Fortæl mig gerne, hvad du har i tankerne. Leder I efter en praktikant, vil jeg også meget gerne høre om jeres team.</p>
+          <address>
+            <strong>Sofia Sønderup Cárdenas</strong>
+            <a id="contact-email" href="mailto:sofiasoenderupcardenas@gmail.com">sofiasoenderupcardenas@gmail.com</a>
+          </address>
+        </div>
+        <form id="contact-form" method="post" aria-labelledby="message-title">
+          <h3 id="message-title" data-en="Write to me">Skriv til mig</h3>
+          <label><span data-en="Your name">Dit navn</span>
+            <input name="sender" autocomplete="name" required maxlength="80">
+          </label>
+          <label><span data-en="Email">E-mail</span>
+            <input name="email" type="email" autocomplete="email" required>
+          </label>
+          <label><span data-en="Phone (optional)">Telefon (valgfrit)</span>
+            <input name="phone" type="tel" autocomplete="tel" maxlength="30">
+          </label>
+          <label><span data-en="Message">Besked</span>
+            <textarea name="message" rows="5" required maxlength="1200"></textarea>
+          </label>
+          <small data-en="Review and send your message in your email app.">Du kan læse beskeden igennem og sende den i dit mailprogram.</small>
+          <button type="submit" class="button button-primary" data-en="Open email draft ↗">Åbn mailkladde ↗</button>
+        </form>
       </div>
     </section>
   </main>
