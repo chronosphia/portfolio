@@ -9,31 +9,35 @@ const galleryImages = [
 const campaignClips = [
   {
     src: 'https://file.garden/aEnM9GK7YhOgwBRb/eclipse.mp4?v=1797343914743',
-    name: 'eclipse'
+    name: 'Eclipse - 2026'
   },
   {
     src: `https://file.garden/aEnM9GK7YhOgwBRb/2017%20yato.mp4?v=1797345016262`,
-    name: `yato`
+    name: `Yato - 2025`
   },
   {
     src: `https://file.garden/aEnM9GK7YhOgwBRb/pepa%20edit.mp4?v=1797345070300`,
-    name: `pepa`
+    name: `Pepa - 2022`
   },
   {
     src: `https://file.garden/aEnM9GK7YhOgwBRb/roadrat%20unlock%20it.mp4?v=1797345084975`,
-    name: `unlock it`
+    name: `Unlock it - 2023`
+  },
+  {
+    src: `https://file.garden/aEnM9GK7YhOgwBRb/chel%20edit%20(1).mp4?v=1797432004552`,
+    name: `Chel - 2022`
   },
   {
     src: `https://file.garden/aEnM9GK7YhOgwBRb/genie%20edit.mp4?v=1797345127481`,
-    name: `genie`
+    name: `Genie - 2022`
   },
   {
     src: `https://file.garden/aEnM9GK7YhOgwBRb/jayvik%20partners.mp4?v=1797345152954`,
-    name: `jayvik`
+    name: `Jayvik - 2024`
   },
   {
     src: `https://file.garden/aEnM9GK7YhOgwBRb/priya%20edit.mp4?v=1797345176034`,
-    name: `priya`
+    name: `Priya - 2022`
   },
 ];
 

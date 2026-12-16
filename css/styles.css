@@ -2,7 +2,8 @@
   --paper: #fcfbfd;
   --white: #fff;
   --ink: #251b32;
-  --muted: #60576b;
+  --muted: #514164;
+  --boldtext: #2f2442;
   --purple: #65438a;
   --lavender: #eee5fa;
   --line: #dfd6e8;
@@ -60,21 +61,32 @@ h3 { font-size: clamp(1.45rem, 3.2vw, 2.45rem); }
 .navigation a:hover, .language-button:hover, .media-toolbar button:enabled:hover, .file-picker:hover { background: var(--lavender); }
 .hero { display: grid; gap: 1.75rem; align-items: center; padding-block: clamp(2rem, 6vw, 5.25rem); }
 .hero-copy { display: grid; justify-items: start; gap: 1rem; }
-.hero-description { color: var(--muted); font-size: clamp(1rem, 2vw, 1.2rem); max-width: 38ch; }
-.hero-art { width: 100%; border-radius: var(--radius); background: var(--lavender); }
+.hero-description { color: var(--boldtext); font-size: clamp(1rem, 2vw, 1.2rem); max-width: 38ch; font-weight: bold}
+.hero-art { position: relative; width: 100%; border-radius: var(--radius); background: var(--lavender); }
+.hero-art > img:first-child { display: block; width: 100%; height: auto; }
+/* Cirklens placering og diameter i persona.svg (640 × 570) */
+.hero-portrait {
+  position: absolute;
+  left: calc(158 / 640 * 100%);
+  top: calc(134 / 570 * 100%);
+  width: calc(306 / 640 * 100%);
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+}
 .actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .35rem; }
 .button, .file-picker { display: inline-flex; align-items: center; border-radius: 2rem; padding: .65rem 1rem; font-weight: 700; text-decoration: none; }
 .button:hover { transform: translateY(-2px); }
-.button-primary { background: var(--ink); color: var(--white); }
-.button-primary:hover { background: var(--purple); }
-.button-secondary { border: 1px solid var(--line); background: var(--white); }
+.button-primary { border: 3px solid var(--line); background: var(--white); color: var(--boldtext); }
+.button-primary:hover { background: var(--lavender); }
+.button-secondary { border: 3px solid var(--line); background: var(--white); }
 .button-secondary:hover { background: var(--lavender); }
 
 /* Kompetencer og projekter */
 .skills-grid { display: grid; gap: .8rem; margin-top: 1.2rem; }
-.skill-card { padding: 1.25rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--lavender); }
-.skill-card:nth-child(2) { background: var(--gray); }
-.skill-card:nth-child(3) { background: #e6d6f4; }
+.skill-card { padding: 1.25rem; border: 3px solid var(--muted); border-radius: var(--radius); background: var(--lavender); }
+.skill-card:nth-child(2) { background: var(--lavender); }
+.skill-card:nth-child(3) { background: #ebdcf8; }
 .skill-icon { display: inline-block; margin-bottom: .65rem; color: var(--purple); font-size: 1.75rem; line-height: 1; }
 .skill-card h3 { font-size: 1.25rem; }
 .skill-card p, .section-intro { margin-top: .55rem; color: var(--muted); }
@@ -84,7 +96,7 @@ h3 { font-size: clamp(1.45rem, 3.2vw, 2.45rem); }
   gap: clamp(1.25rem, 4vw, 3rem);
   margin-top: 1.25rem;
   padding: clamp(1rem, 3vw, 2rem);
-  border: 1px solid var(--line);
+  border: 3px solid var(--line);
   border-radius: var(--radius);
   background: var(--white);
 }
@@ -123,11 +135,20 @@ h3 { font-size: clamp(1.45rem, 3.2vw, 2.45rem); }
 .clip-select select { min-width: 0; max-width: 65%; font: inherit; }
 
 /* Om mig, kontakt og sidefod */
+.about p {font-weight: 450;)
+  text-align: center;
+}
+#migselv {
+  width: 13rem;
+  max-width: 75%;
+  margin-inline: auto;
+}
+#about-title { text-align: center; }
 .about { background: var(--gray); padding-block: clamp(2rem, 6vw, 4.5rem); }
 .about-inner { display: grid; gap: 1.5rem; align-items: center; }
 .about h2, .about p:not(.eyebrow) { margin-top: .65rem; }
 .about-facts { display: grid; gap: .55rem; }
-.about-facts > div { background: var(--white); border: 1px solid var(--line); border-radius: .85rem; padding: .8rem 1rem; }
+.about-facts > div { background: var(--white); border: 3px solid var(--line); border-radius: .85rem; padding: .8rem 1rem; }
 .about-facts dt { font-weight: 750; }
 .about-facts dd { color: var(--muted); }
 .contact { margin-bottom: var(--section); }
@@ -138,8 +159,8 @@ h3 { font-size: clamp(1.45rem, 3.2vw, 2.45rem); }
   text-align: center;
   color: var(--purple);
   border-radius: var(--radius);
-  background: radial-gradient(ellipse at bottom left, #facbc9, transparent 65%),
-              linear-gradient(115deg, #fff1eb, var(--lavender));
+  background: radial-gradient(ellipse at bottom left, #eee5fa, transparent 65%),
+              linear-gradient(115deg, #eee5fa, var(--lavender));
 }
 .contact-banner::before, .contact-banner::after {
   content: "";
